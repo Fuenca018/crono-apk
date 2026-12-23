@@ -6,5 +6,3 @@ Cada versión incluye el APK y `version.json`, con el número de versión, las n
 
 Huella SHA-256 del certificado de firma:
 `a749225037906fc2218ca985a4e96e027de1bcbe16e6c0cac8b2972aed675496`
-
-Trazados de circuitos: © OpenStreetMap contributors, licencia ODbL.
